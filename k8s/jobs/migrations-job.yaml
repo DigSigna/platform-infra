@@ -38,7 +38,7 @@ spec:
       restartPolicy: Never
       containers:
       - name: migrate
-        image: ghcr.io/digsigna/migrations:1.0.76
+        image: ghcr.io/digsigna/migrations:1.0.77
         imagePullPolicy: IfNotPresent
         env:
         - name: DATABASE_URL
